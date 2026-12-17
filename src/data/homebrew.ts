@@ -372,6 +372,139 @@ export const homebrew: HomebrewEntry[] = [
     summary: 'Enxerga no Plano Etéreo (60 pés), ouve espíritos e ganha PVs temporários iguais ao ND ao zerar um morto-vivo.',
     spoiler: 0,
   },
+
+  // Sistemas & Regras do Cenário
+  {
+    id: 'sys-criacao-personagem',
+    name: 'Criação de Personagens & Dragões de Odav',
+    subtitle: 'Sistema · Guia do Jogador (Pág. 21)',
+    kind: 'sistema',
+    sigil: '📜',
+    summary:
+      'Diretrizes oficiais para criar personagens em Odav: compra de pontos, raças e feitiços permitidos/banidos, equipamentos iniciais e 5 cores extras de dragões cromáticos.',
+    features: [
+      {
+        name: 'Atributos & Itens Iniciais',
+        text: 'Atributos por Compra de Pontos. Campanhas principais (Nível 2): ouro inicial OU itens de classe e antecedente + 1 item mágico incomum.',
+      },
+      {
+        name: 'Raças Permitidas & Proibidas',
+        text: 'Permitidas: Humano, Elfo, Meio-Elfo, Anão, Gnomo, Halfling, Tiefling, Yuan-Ti (MoM), Aasimar (MoM), Dragonborn, Genasi, Orc, Hexblood, Kobold (MoM), Lizardfolk (MoM), Shifter. Proibidas: Humano (Variante) e Custom Lineage.',
+      },
+      {
+        name: 'Restrições de Classe, Antecedente, Talentos e Magias',
+        text: 'Classe proibida: Artífice. Backgrounds proibidos: Strixhaven, House Agent, Dragonlance, Ravnica, Astral Adventure, Witchlight, Tal\'Dorei e organizações de outros cenários. Feats proibidos: Strixhaven Initiate/Mascot e Dragonlance. Elemental Adept: imunidade ao elemento escolhido vira resistência. Feitiços banidos: Conjure Animals, Conjure Woodland Beings, Rope Trick e Mass Suggestion.',
+      },
+      {
+        name: '5 Cores Extras de Dragões Cromáticos',
+        text: 'Além das cores oficiais (e todos os Metálicos e Gemáticos), jogadores podem criar dragões adultos ou mais jovens das cores: Laranja (sopro explosivo · zonas úmidas e tropicais), Roxo (sopro de plasma · cavernas escuras), Amarelo (sopro de sal · zonas litorâneas), Marrom (deserto) e Cinza (montanhas).',
+      },
+    ],
+    tags: ['Criação', 'Dragões', 'Regras'],
+    spoiler: 0,
+  },
+  {
+    id: 'sys-planicie-hostilidade',
+    name: 'Planície da Hostilidade (Battle Royale)',
+    subtitle: 'Sistema · One-Shots Nível 14 · Trapaça Dracônica',
+    kind: 'sistema',
+    sigil: '⚔',
+    summary:
+      'Regras das disputas de elite entre representantes dos Reis Dragões nas Planícies da Hostilidade, incluindo a reação exclusiva Trapaça Dracônica.',
+    features: [
+      {
+        name: 'Formato & Representação',
+        text: 'One-Shots de 1–2 sessões (Nível 14, 2–5 jogadores). Cada jogador representa um Rei Dragão diferente e recebe gratuitamente o talento Bênção do Dragão (Cromático, Metálico ou Gemático) correspondente ao reino escolhido.',
+      },
+      {
+        name: 'Equipamento de Elite',
+        text: 'Equipamento inicial + 5.000 + (1d10 × 150) Peças de Ouro + 1 Item Mágico Muito Raro.',
+      },
+      {
+        name: 'Trapaça Dracônica (Reação Especial)',
+        text: '1x por One-Shot: quando for alvo de um ataque, precisar fazer uma salvaguarda ou um teste de habilidade, use sua reação para fazer o ataque errar automaticamente ou obter sucesso automático. Só recupera o uso ao fim do conflito ou ao desferir o golpe final em um oponente.',
+      },
+      {
+        name: 'Morte & Derrota Definitiva',
+        text: 'Vencedores/sobreviventes podem retornar em futuros conflitos. Quem morrer não é ressuscitado — e mesmo em condições alternativas de vitória, quem perder não pode mais usar o personagem.',
+      },
+    ],
+    tags: ['One-Shot', 'PvP', 'Reis Dragões'],
+    spoiler: 0,
+    related: ['planicies-hostilidade'],
+  },
+  {
+    id: 'sys-alquimia-avancada',
+    name: 'Alquimia Avançada (Johanna Taschel)',
+    subtitle: 'Sistema · Extração & Reagentes Raros',
+    kind: 'sistema',
+    sigil: '⚗',
+    summary:
+      'Sistema exclusivo de extração e combinação de reagentes exóticos do subterrâneo e de criaturas aberrantes para criar poções, óleos de armas e reações antigravitacionais.',
+    features: [
+      {
+        name: 'Reagentes Raros Catalogados',
+        text: 'Pó de osso de Gigante (Alator), Massa encefálica de Devorador de Intelecto, Água de gravidade invertida (Riacho Invertido de Fossofundo), Água elemental, Carne de Mímico e Cogumelos bioluminescentes.',
+      },
+      {
+        name: 'Aplicações em Campo',
+        text: 'Combinações permitem destilar poções especiais, óleos elementais/aberrantes para armas e misturas antigravitacionais — usadas por Johanna em Fossofundo e no Lago Profano.',
+      },
+    ],
+    tags: ['Alquimia', 'Ecos do Passado'],
+    spoiler: 35,
+    campaign: 'ecos',
+    related: ['johanna', 'fossofundo'],
+  },
+  {
+    id: 'sys-balanca-ordem-caos',
+    name: 'Balança de Ordem e Caos (Luthienar)',
+    subtitle: 'Sistema · Mecânica Espiritual de Hathor',
+    kind: 'sistema',
+    sigil: '⚖',
+    summary:
+      'Mecânica espiritual atrelada à lâmina mutável Luthienar, refletindo o conflito interno entre o sangue celestial e o caos que escurece a base da espada.',
+    features: [
+      {
+        name: 'Polo da Ordem',
+        text: 'Quando a Balança pende para a Ordem, canaliza o legado celestial de Hathor, manifestando magias radiantes como Guiding Bolt.',
+      },
+      {
+        name: 'Polo do Caos',
+        text: 'Quando o Caos prevalece (e a base de Luthienar escurece), libera o poder sombrio do pacto com magias como Bane, Hex e Armor of Agathys.',
+      },
+    ],
+    tags: ['Luthienar', 'Aquilisar'],
+    spoiler: 0,
+    campaign: 'aquilisar',
+    related: ['hathor', 'luthienar'],
+  },
+  {
+    id: 'sys-subplots-bg',
+    name: 'Subplots de Background (Aquilisar & Ecos)',
+    subtitle: 'Sistema · Ganchos Pré-Costurados (Págs. 29–30)',
+    kind: 'sistema',
+    sigil: '🧵',
+    summary:
+      'Fios narrativos oficiais do Guia do Jogador para amarrar o passado dos personagens diretamente aos mistérios de Dobrarrio e Fossofundo (sem repetir entre jogadores).',
+    features: [
+      {
+        name: 'O Segredo de Aquilisar — Ganchos 1 a 4',
+        text: '(1) Pai/mãe sumiu após seu nascimento com destino a Dobrarrio. (2) Alguém querido no Enclave da Folha Dourada pediu encontro antes do festival da colheita. (3) Família morta pela Irmandade do Fogo Negro, vista perto de Dobrarrio. (4) Enviado do Norte/Leste para investigar a fertilidade das águas do Rio Stonehelm.',
+      },
+      {
+        name: 'O Segredo de Aquilisar — Ganchos 5 a 8',
+        text: '(5) Diplomata nobre a serviço de um Rei Dragão levando carta ao festival. (6) Agente da Segunda Aliança caçando alvos perto da Cordilheira Esquecida. (7) Pesadelos recorrentes — um antigo estudante de Crysalith em Dobrarrio pode ajudar. (8) Entregar no templo de Dobrarrio uma escultura em honra ao Peregrino, último desejo do seu pai.',
+      },
+      {
+        name: 'Ecos do Passado — Ganchos 1 a 6',
+        text: '(1) Parente desaparecido nos níveis inferiores de Fossofundo. (2) Favor cobrado pelo Enclave da Folha Dourada para investigar o subsolo. (3) Uma voz chama seu nome em sonhos e vigílias desde as profundezas. (4) Joia familiar esculpida com pedras amaldiçoadas do Fosso. (5) Sem memórias anteriores à saída das cavernas inferiores há alguns anos. (6) Servir nas patrulhas de Baerylis para quitar o juramento vitalício seu ou de um familiar.',
+      },
+    ],
+    tags: ['Background', 'Campanhas'],
+    spoiler: 0,
+    related: ['dobrarrio', 'fossofundo'],
+  },
 ];
 
 export const HOMEBREW_KINDS: Record<HomebrewEntry['kind'], string> = {

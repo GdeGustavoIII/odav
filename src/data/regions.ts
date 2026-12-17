@@ -571,6 +571,101 @@ export const regions: Region[] = [
     campaign: 'ecos',
     related: ['arquivistas'],
   },
+  {
+    id: 'emberhold',
+    name: 'Emberhold',
+    subtitle: 'O Forte da Primeira Aliança',
+    kind: 'local',
+    sigil: '🏰',
+    coords: { x: 62, y: 46 },
+    summary:
+      'Forte construído pré-Cataclismo por representantes de todas as raças sob a tutela d\'O Escritor. Quase destruído no Cataclismo antes de Elyndria transportar Quillpeak.',
+    body: [
+      'De Emberhold saíram os heróis da Primeira Aliança — Elyndria e Elred Whisperwind, Baal Shadowscar, Lily Goodfoot, Abraham Belrose e A Senhora das Profundezas.',
+      'Também foi o destino para onde a brisa guiou Magda após a destruição de sua vila élfica.',
+    ],
+    tags: ['Primeira Aliança', 'Pré-Cataclismo'],
+    spoiler: 0,
+    related: ['escritor', 'conhecedora', 'fossofundo'],
+  },
+  {
+    id: 'porto-cinza',
+    name: 'Porto Cinza',
+    subtitle: 'Escala dos mares do sul',
+    kind: 'local',
+    sigil: '⚓',
+    coords: { x: 20, y: 78 },
+    summary:
+      'Porto costeiro frequentado pelo navegador Jagash e por patrulhas dos Vigias da Fronteira, ponto de passagem nas rotas próximas às Areias de Eclipsia.',
+    tags: ['Mares do Sul', 'Aquilisar'],
+    spoiler: 35,
+    campaign: 'aquilisar',
+    related: ['areias-eclipsia', 'porto-selene'],
+  },
+  {
+    id: 'cova-homem-morto',
+    name: 'Cova do Homem Morto',
+    subtitle: 'Reduto de Viktor e das Presas de Ishtar',
+    kind: 'local',
+    sigil: '☠',
+    coords: { x: 14, y: 64 },
+    summary:
+      'Enclave marítimo sombrio habitado por Viktor, o Homem Morto (amaldiçoado por bruxas), pelo draconato verde Devon e por membros das Presas de Ishtar.',
+    body: [
+      'Visitada pelo grupo de Aquilisar durante o arco marítimo (Sessão 34), onde encontraram Amália e Sylas e obtiveram pistas sobre a Tartaruga-Dragão e os Arautos do Eclipse.',
+    ],
+    tags: ['Mares do Sul', 'Presas de Ishtar'],
+    spoiler: 60,
+    campaign: 'aquilisar',
+    related: ['porto-selene'],
+  },
+  {
+    id: 'gruta-que-geme',
+    name: 'Gruta que Geme',
+    subtitle: 'Refúgio do simulacrum de Crysalith',
+    kind: 'local',
+    sigil: '◇',
+    coords: { x: 28, y: 74 },
+    summary:
+      'Caverna litorânea ecoante onde o grupo de Aquilisar encontrou um simulacrum do Dragão Ametista Crysalith, itens arcanos e os primeiros alertas sobre Zal\'kesh.',
+    tags: ['Crysalith', 'Zal\'kesh'],
+    spoiler: 60,
+    campaign: 'aquilisar',
+    related: ['espelho-ametista', 'zalkesh'],
+  },
+  {
+    id: 'vaess-thalara',
+    name: 'Ruínas de Vaess-Thalara',
+    subtitle: 'Palco do Desastre da Oitava Runa',
+    kind: 'local',
+    sigil: '⟁',
+    coords: { x: 68, y: 62 },
+    summary:
+      'Ruínas antigas na periferia do Deserto da Miragem Carmesim onde Dimitri Ackermann e Vessar Thalara ergueram o mecanismo de doze braços para enjaular Z\'oridan.',
+    body: [
+      'No Desastre da Oitava Runa, Derek Vaelthorn serviu de isca; diante da falha do selo, o Arconte Ydras sacrificou-se com sua lança-pena para conter a demônio Z\'oridan.',
+    ],
+    tags: ['Oitava Runa', 'Linhagens Duais'],
+    spoiler: 75,
+    campaign: 'aquilisar',
+    related: ['dimitri', 'linhagem-derek', 'diario-dimitri'],
+  },
+  {
+    id: 'drachenfels',
+    name: 'Drachenfels',
+    subtitle: 'Domínio da casa médica Carstens-Drachenfels',
+    kind: 'local',
+    sigil: '🕯',
+    coords: { x: 48, y: 15 },
+    summary:
+      'Propriedade nobre da família Carstens-Drachenfels, detentora da cadeira de Medicina no Conselho e intimamente ligada ao Aurum Sanctum e à reitora Auriphos.',
+    body: [
+      'Lar de Matthias Theobald von Dämmerlicht-Carstens Drachenfels, do Dr. Alarich e da Dra. Elsbeth, onde Friedrich foi velado em Vitius 13.',
+    ],
+    tags: ['Aurum Sanctum', 'Medicina Arcana'],
+    spoiler: 0,
+    related: ['aurum-sanctum', 'diario-matthias'],
+  },
 
   // ───────────── Obras Inacabadas ─────────────
   {

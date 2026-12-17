@@ -96,7 +96,7 @@ export const ALL_ENTRIES: SearchHit[] = [
     route: `/sessoes?id=${s.id}`,
     spoiler: s.spoiler,
     sigil: '📜',
-    haystack: norm([s.name, s.subtitle, s.summary, ...(s.locations ?? [])].filter(Boolean).join(' ')),
+    haystack: norm([s.name, s.subtitle, s.arc, s.summary, ...(s.body ?? []), ...(s.quotes ?? []), ...(s.locations ?? [])].filter(Boolean).join(' ')),
   })),
   ...moments.map((m) => ({
     id: m.id,

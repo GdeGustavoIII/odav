@@ -120,7 +120,13 @@ export interface SyncRow {
 export interface Session extends Entry {
   number: number;
   campaign: CampaignId;
+  /** Arco narrativo da campanha para filtragem */
+  arc?: string;
+  /** Rótulo customizado (ex.: "Sessão Solo", "Season Finale — Ato I") */
+  episodeLabel?: string;
   locations?: string[];
+  /** Falas marcantes destacadas no leitor */
+  quotes?: string[];
 }
 
 export type MomentCategory = 'climax' | 'combate' | 'lore' | 'comico';
