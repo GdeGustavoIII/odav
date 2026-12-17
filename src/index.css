@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0E0D11;
+    color: #EAE4D7;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #0E0D11;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(197, 160, 89, 0.08), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 90% 10%, rgba(123, 75, 148, 0.08), transparent 55%);
+    color: #EAE4D7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+    letter-spacing: 0.03em;
+  }
+
+  ::selection {
+    background-color: rgba(197, 160, 89, 0.28);
+    color: #EAE4D7;
+  }
+}
+
+@layer components {
+  .odav-card {
+    @apply rounded-xl border border-gold/20 bg-night/90 backdrop-blur-sm transition-all duration-200;
+  }
+
+  .odav-card-hover {
+    @apply odav-card hover:border-gold/55 hover:shadow-glow;
+  }
+
+  .odav-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-gold/25 bg-abyss/70 px-2.5 py-0.5 text-xs font-medium text-parchment/85;
+  }
+
+  .odav-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gold/40 bg-gold/10 px-4 py-2 text-sm font-medium text-gold transition hover:bg-gold/20 hover:border-gold;
+  }
+
+  .odav-tab {
+    @apply rounded-lg border px-3.5 py-1.5 text-xs sm:text-sm font-medium transition;
+  }
+
+  .odav-tab-active {
+    @apply border-gold bg-gold/15 text-gold shadow-sm;
+  }
+
+  .odav-tab-idle {
+    @apply border-gold/15 bg-night/60 text-parchment/70 hover:border-gold/35 hover:text-parchment;
+  }
+
+  .gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(197, 160, 89, 0.55), transparent);
+  }
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0E0D11;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.5);
+}
